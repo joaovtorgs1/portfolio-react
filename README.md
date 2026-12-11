@@ -45,4 +45,8 @@ Publicado na Vercel. O arquivo `vercel.json` redireciona todas as rotas para `in
 
 ## Reflexão: qual o impacto de ter um projeto documentado e publicado no portfólio?
 
-(Escreva aqui, com suas palavras, 1 ou 2 parágrafos. Veja as ideias abaixo.)
+Ter um projeto documentado e publicado no portfólio mostra que eu consigo levar uma ideia do início ao fim. Quando um recrutador abre o meu link, ele não precisa imaginar como o projeto funciona: ele vê o site no ar, navega pelas páginas, testa no celular e confere que os dados da API aparecem de verdade. Isso vale mais do que apenas escrever "sei React" no currículo.
+
+O README é a primeira coisa que o recrutador lê porque ele mostra, em poucos minutos, como eu explico e organizo o meu trabalho. Com a descrição do projeto, os prints, as tecnologias e o passo a passo para rodar, qualquer pessoa entende o que eu fiz sem precisar me perguntar. Isso é importante em uma equipe, onde outras pessoas vão ler e dar continuidade ao meu código.
+
+Para mim, que estou começando em Engenharia da Computação, esse projeto também mostra que sei terminar o que começo: programei, testei o build, publiquei online e documentei. Além disso, o meu histórico no GitHub registra a minha evolução e me dá confiança para participar de projetos reais, como os que já fiz para empresas.
