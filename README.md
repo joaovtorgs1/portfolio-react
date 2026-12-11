@@ -2,7 +2,7 @@
 
 Sou João Vitor, tenho 18 anos e estou nos primeiros períodos de Engenharia da Computação na Tech X. Este portfólio, feito em React, reúne os projetos em que atuei (Empresa São Paulo, Everest, Supernova e Clínicas do Ceuma) e carrega meus repositórios do GitHub em tempo real.
 
-🔗 **Deploy:** https://COLE-AQUI-O-LINK-DA-VERCEL
+🔗 **Deploy:** https://portfolio-vuhs.vercel.app/
 📦 **Repositório:** https://github.com/joaovtorgs1/portfolio-react
 
 ## Prints de tela
